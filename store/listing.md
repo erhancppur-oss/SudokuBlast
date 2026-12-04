@@ -48,7 +48,7 @@ Sudoku Blast is free and contains ads. Developed by Maximasoft.
 **Uygulama adı:** Sudoku Blast: Blok Bulmaca
 
 **Kısa açıklama:**
-Blokları 9×9 sudoku ızgarasına sürükle. Satır, sütun ve kutuları doldur – PATLAT!
+Blokları 9×9 sudoku ızgarasına sürükle. Satır, sütun, kutu doldur – PATLAT!
 
 **Tam açıklama:**
 Rakam yok. Stres yok. Sadece sürükle, doldur ve PATLAT! 💥

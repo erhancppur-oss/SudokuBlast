@@ -154,8 +154,14 @@ def screenshots():
             continue
         im = Image.open(os.path.join(src, f)).convert('RGB')
         w, h = im.size
-        # drop the 3-button navigation bar (132 px at 1080x2220) and keep the ratio under 2:1
-        im = im.crop((0, 0, w, min(h - 132, 2 * w)))
+        # drop the 3-button navigation bar (132 px at 1080x2220), then fit into an exact 9:16 frame
+        im = im.crop((0, 0, w, h - 132))
+        H, W = 1920, 1080
+        sw = int(im.width * H / im.height)
+        fg = im.resize((sw, H), Image.LANCZOS)
+        bgim = im.resize((W, H), Image.LANCZOS).filter(ImageFilter.GaussianBlur(30))
+        bgim.paste(fg, ((W - sw) // 2, 0))
+        im = bgim
         im.save(os.path.join(out, f))
 
 
