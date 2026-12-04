@@ -49,11 +49,11 @@ android {
             minifyEnabled true
             shrinkResources true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
-            // Real AdMob ids: pass -PADMOB_APP_ID=... etc. (or replace the TEST_* fallbacks once the AdMob app exists)
-            manifestPlaceholders = [admobAppId: (findProperty('ADMOB_APP_ID') ?: TEST_APP)]
-            buildConfigField 'String', 'AD_BANNER', "\"${findProperty('ADMOB_BANNER') ?: TEST_BANNER}\""
-            buildConfigField 'String', 'AD_INTERSTITIAL', "\"${findProperty('ADMOB_INTERSTITIAL') ?: TEST_INTER}\""
-            buildConfigField 'String', 'AD_REWARDED', "\"${findProperty('ADMOB_REWARDED') ?: TEST_REWARD}\""
+            // Real AdMob ids (AdMob > Apps > Sudoku Blast). Can be overridden with -PADMOB_* properties.
+            manifestPlaceholders = [admobAppId: (findProperty('ADMOB_APP_ID') ?: 'ca-app-pub-1210933263813150~6846593762')]
+            buildConfigField 'String', 'AD_BANNER', "\"${findProperty('ADMOB_BANNER') ?: 'ca-app-pub-1210933263813150/3192300114'}\""
+            buildConfigField 'String', 'AD_INTERSTITIAL', "\"${findProperty('ADMOB_INTERSTITIAL') ?: 'ca-app-pub-1210933263813150/9161765912'}\""
+            buildConfigField 'String', 'AD_REWARDED', "\"${findProperty('ADMOB_REWARDED') ?: 'ca-app-pub-1210933263813150/9876081784'}\""
             if (keystorePropsFile.exists()) {
                 signingConfig signingConfigs.release
             }

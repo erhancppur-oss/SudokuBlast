@@ -16,7 +16,7 @@ A block-puzzle Android game by Maximasoft: a 9×9 sudoku board without digits, t
 ./gradlew bundleRelease -PADMOB_APP_ID=... -PADMOB_BANNER=... -PADMOB_INTERSTITIAL=... -PADMOB_REWARDED=...
 ```
 
-Without `-PADMOB_*` the release build uses Google's test ad ids. Signing reads `keystore.properties` and the upload keystore (both git-ignored).
+The release build uses the real AdMob ids of the "Sudoku Blast" app; `-PADMOB_*` properties override them. Signing reads `keystore.properties` and the upload keystore (both git-ignored).
 
 Debug builds can open a demo board (one move from a triple blast): 
 `adb shell am start -n com.maximasoft.sudokublast/.GameActivity --ei demo 31` (rule bit mask), add `--ez over true` for the game-over panel.
