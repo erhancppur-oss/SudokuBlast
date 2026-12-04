@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#1A1240</color>
+    <style name="Theme.SudokuBlast" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">#FF4FA3</item>
+        <item name="colorPrimaryDark">#1A1240</item>
+        <item name="colorAccent">#FFD23F</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">#1A1240</item>
+        <item name="android:navigationBarColor">#1A1240</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>
